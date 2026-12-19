@@ -4,7 +4,8 @@
 - **Web Uygulaması:** [WhaleStreet'i İncele](https://finans-takip-app-nine.vercel.app/)
 - **Android Uygulaması:** [WhaleStreet.apk İndir](https://github.com/mehmet-yagli/finans-takip-app/releases/latest) (Tıkla ve Kur!)
 
-"Güvenlik (API anahtarı koruması) ve ücretsiz dış piyasa API limitleri nedeniyle canlı demoda AI asistanı ve anlık kripto/hisse akışı kısıtlıdır; tüm özellikler için projeyi lokalde .env tanımlayarak çalıştırabilirsiniz."
+> [!NOTE]
+> Güvenlik (API anahtarı koruması) ve ücretsiz dış piyasa API limitleri nedeniyle canlı demoda AI asistanı ve anlık kripto/hisse akışı kısıtlıdır; tüm özellikler için projeyi lokalde `.env` tanımlayarak çalıştırabilirsiniz.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Stack](https://img.shields.io/badge/Stack-MERN-important.svg)
